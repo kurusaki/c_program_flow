@@ -14,7 +14,7 @@ CodeBoost Laboの動画シリーズに対応するサンプルコードと学習
 4. [条件が成り立つとどの行へ進む？｜`if` と `else`](04_if_else/README.md)（[YouTube](https://youtu.be/ZGu0w2VIfCQ)）
 5. [`while` はどこへ戻る？｜条件・処理・更新](05_while/README.md)（[YouTube](https://youtu.be/LriQMbA4K0Y)）
 6. [`for` の3つの式はいつ動く？｜初期化・条件・更新](06_for/README.md)（[YouTube](https://youtu.be/9DZTdLawk38)）
-7. [関数を呼ぶとどこへ進む？｜引数と呼び出し元](07_function/README.md)
+7. [関数を呼ぶとどこへ進む？｜引数と呼び出し元](07_function/README.md)（[YouTube](https://youtu.be/SeftZ1oYeT0)）
 8. `return` の値はどこへ行く？｜戻り値を受け取る
 9. 自分自身を呼んだ関数はどこへ戻る？｜再帰
 10. コンパイラのエラーはどこから読む？｜診断とマニュアル
