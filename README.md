@@ -6,7 +6,7 @@ CodeBoost Laboの動画シリーズに対応するサンプルコードと学習
 
 ## シリーズ一覧
 
-リンクを付けた回の教材をこのリポジトリに収録しています。第7回以降は制作予定です。
+リンクを付けた回の教材をこのリポジトリに収録しています。第8回以降は制作予定です。
 
 1. [Cのコードを動かそう｜clangでコンパイルして実行](01_hello/README.md)
 2. [Cのプログラムはどこから動く？｜`main` と順次処理](02_sequence/README.md)（[YouTube](https://youtu.be/68xoWZnkoPs)）
@@ -14,7 +14,7 @@ CodeBoost Laboの動画シリーズに対応するサンプルコードと学習
 4. [条件が成り立つとどの行へ進む？｜`if` と `else`](04_if_else/README.md)（[YouTube](https://youtu.be/ZGu0w2VIfCQ)）
 5. [`while` はどこへ戻る？｜条件・処理・更新](05_while/README.md)（[YouTube](https://youtu.be/LriQMbA4K0Y)）
 6. [`for` の3つの式はいつ動く？｜初期化・条件・更新](06_for/README.md)（[YouTube](https://youtu.be/9DZTdLawk38)）
-7. 関数を呼ぶとどこへ進む？｜引数と呼び出し元
+7. [関数を呼ぶとどこへ進む？｜引数と呼び出し元](07_function/README.md)
 8. `return` の値はどこへ行く？｜戻り値を受け取る
 9. 自分自身を呼んだ関数はどこへ戻る？｜再帰
 10. コンパイラのエラーはどこから読む？｜診断とマニュアル
